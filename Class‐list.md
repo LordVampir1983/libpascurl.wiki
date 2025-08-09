@@ -1,12 +1,12 @@
 Object wrapper contains the next classes:
-* [TSession class](https://github.com/isemenkov/libpascurl/wiki/TSession-class) which present cURL session to assign request params.
+* [TSession class](https://github.com/LordVampir1983/libpascurl/wiki/TSession-class) which present cURL session to assign request params.
   * TLinkedList class
   * TErrorStack class
-  * [TOptionsProperty class](https://github.com/isemenkov/libpascurl/wiki/TOptionsProperty)
-  * [TProtocolProperty class](https://github.com/isemenkov/libpascurl/wiki/TProtocolProperty)
+  * [TOptionsProperty class](https://github.com/LordVampir1983/libpascurl/wiki/TOptionsProperty)
+  * [TProtocolProperty class](https://github.com/LordVampir1983/libpascurl/wiki/TProtocolProperty)
   * TTCPProperty class
   * TDNSProperty class
-  * [TSecurityProperty class](https://github.com/isemenkov/libpascurl/wiki/TSecurityProperty)
+  * [TSecurityProperty class](https://github.com/LordVampir1983/libpascurl/wiki/TSecurityProperty)
   * TProxyProperty class
     * TSOCKS5Property class
     * TProxySecurityProperty class 
